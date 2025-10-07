@@ -1,0 +1,5 @@
+{
+  "name": "Afthal's AI Stock Photo Assistant",
+  "description": "An AI-powered tool to generate optimized titles and tags for your Adobe Stock images. Upload your images and let Gemini create compelling metadata to increase visibility and sales.",
+  "requestFramePermissions": []
+}
